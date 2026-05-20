@@ -1,0 +1,8 @@
+/* frontend railway.toml */
+[build]
+builder = "NIXPACKS"
+buildCommand = "npm run build"
+
+[deploy]
+startCommand = "npx serve dist -s -l 3000"
+restartPolicyType = "ON_FAILURE"
